@@ -228,3 +228,7 @@ Durante el desarrollo de este trabajo aprendí a utilizar correctamente los prin
 Uno de los aspectos más importantes fue entender la encapsulación, ya que permite proteger los datos internos y controlar cómo se accede o modifica la información. También aprendí a utilizar propiedades, métodos especiales y diferentes tipos de atributos para crear programas más organizados y seguros.
 
 El principal reto fue comprender cuándo utilizar atributos públicos, protegidos o privados, así como implementar correctamente getters, setters y propiedades. Sin embargo, mediante la práctica constante con los ejercicios y talleres, logré fortalecer mis conocimientos sobre Programación Orientada a Objetos y mejorar la organización de mis programas en Python.
+
+## Socialización
+
+[video](https://youtu.be/XUPt3fJaq7Y)
